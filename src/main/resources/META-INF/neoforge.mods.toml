@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "rfts"
+version = "1.0.0"
+displayName = "Recruits Fast Targeting"
+description = "Recruits find targets faster (idle scan 10 ticks instead of 20) with a global scan budget and automatic fallback to the original timings when the server is lagging."
+
+[[mixins]]
+config = "rfts.mixins.json"
+
+[[dependencies.rfts]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rfts]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rfts]]
+modId = "recruits"
+type = "required"
+versionRange = "[1.15.2,)"
+ordering = "AFTER"
+side = "BOTH"
